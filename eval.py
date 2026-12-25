@@ -383,6 +383,6 @@ if __name__ == "__main__":
     # initialize LLM judge predictor (for open-ended evaluation)
     predictor = APIPredictor(API_KEY, API_BASE_URL, JUDGE_MODEL)
 
-    for model in ["claude_sonnet4.6", "claude-opus4.7", "gemini-3.1-pro-preview", "gpt-5.5", "gpt-5.4", "glm-5.2", "glm-4.7", "MiniMax-M2.1", "MiniMax-M2.5", "InternVL3_5-8B", "MiMo-VL-7B-RL", "llava-v1.6-mistral-7b-hf", "kimi-k2.6", "kimi-k2-thinking", "qwen3-vl-8b-instruct", "qwen3.5-plus", "qwen3.7-plus"]:
+    for model in ["claude-opus4.7", "gemini-3.1-pro-preview", "gpt-5.5", "InternVL3_5-8B", "MiMo-VL-7B-RL", "llava-v1.6-mistral-7b-hf", "kimi-k2.6", "qwen3.7-plus"]:
         binary_eval(test_path=os.path.join(root, "TEST", f"{model}_final.json"),
                     predictor=predictor)
